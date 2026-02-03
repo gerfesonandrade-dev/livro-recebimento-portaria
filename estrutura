@@ -1,0 +1,23 @@
+livro-recebimento-portaria/
+├─ server.js
+├─ package.json
+├─ .env.example
+├─ /public
+│  ├─ index.html        (dashboard)
+│  ├─ importar.html     (upload CSV)
+│  ├─ styles.css
+│  └─ app.js
+├─ /views
+│  └─ dia.html          (relatório livro – reutiliza seu HTML)
+├─ /routes
+│  ├─ importar.js
+│  ├─ dias.js
+│  └─ whatsapp.js
+├─ /utils
+│  ├─ csvParser.js
+│  ├─ formatNFs.js
+│  ├─ parseMoney.js
+│  └─ parseDate.js
+├─ /db
+│  └─ schema.sql
+└─ README.md
